@@ -217,3 +217,38 @@ args.inputs.controller_one.right_analog_y_perc
 ```
 
 ---
+
+---
+
+list of normal alphabet characters
+
+```ruby
+# @gtk
+    attr_accessor :exclamation_point,
+                  :zero, :one, :two, :three, :four,
+                  :five, :six, :seven, :eight, :nine,
+                  :backspace, :delete, :escape, :enter, :tab,
+                  :open_round_brace, :close_round_brace,
+                  :open_curly_brace, :close_curly_brace,
+                  :open_square_brace, :close_square_brace,
+                  :colon, :semicolon, :equal_sign,
+                  :hyphen, :space, :dollar_sign,
+                  :double_quotation_mark,
+                  :single_quotation_mark,
+                  :backtick,
+                  :tilde, :period, :comma, :pipe,
+                  :underscore,
+                  :a, :b, :c, :d, :e, :f, :g, :h,
+                  :i, :j, :k, :l, :m, :n, :o, :p,
+                  :q, :r, :s, :t, :u, :v, :w, :x,
+                  :y, :z,
+                  :shift, :control, :alt, :meta,
+                  :left, :right, :up, :down, :pageup, :pagedown,
+                  :char, :plus, :at, :forward_slash, :back_slash, :asterisk,
+                  :less_than, :greater_than, :carat, :ampersand, :superscript_two,
+                  :circumflex,
+                  :question_mark, :section_sign, :ordinal_indicator,
+                  :raw_key
+```
+
+---
